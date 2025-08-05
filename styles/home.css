@@ -1,0 +1,14 @@
+h5 {
+    color: blue;
+    text-decoration: none;
+}
+a{
+    margin: 25px;
+    padding: 10px 20px;
+    background-color: aqua;
+    text-decoration: none;
+}
+a:hover{
+    color: aqua;
+    background-color: blueviolet;
+}
